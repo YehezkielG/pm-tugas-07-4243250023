@@ -88,4 +88,4 @@ flutter test
 
 ## Pernyataan Penggunaan AI
 
-AI digunakan sebagai asisten pendukung dalam menyusun struktur dokumentasi README, serta memverifikasi hasil analisis dan pengujian otomatis. Proses menjalankan aplikasi, pengambilan tangkapan layar, dan validasi akhir dilakukan secara langsung oleh saya.
+AI digunakan sebagai asisten pendukung dalam menyusun struktur dokumentasi README, serta memverifikasi hasil analisis dan pengujian.
