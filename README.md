@@ -56,7 +56,7 @@ Untuk pengelolaan *lifecycle* `StatefulWidget` di `HalamanForm`, ketiga `TextEdi
 ### 1. Halaman Daftar Tugas
 Menampilkan daftar tugas kuliah, `FilterChip` (*Semua/Aktif/Selesai*), checkbox penyelesaian, tombol hapus, serta badge jumlah tugas aktif.
 
-<img src="screenshots/daftar.png" alt="Halaman Daftar Tugas" width="280" />
+<img src="screenshots/list-tugas.png" alt="Halaman Daftar Tugas" width="280" />
 
 ### 2. Halaman Form Tambah Tugas
 Menampilkan form input judul, mata kuliah, dan pemilih tanggal tenggat beserta validasi input.
@@ -66,7 +66,7 @@ Menampilkan form input judul, mata kuliah, dan pemilih tanggal tenggat beserta v
 ### 3. Halaman Statistik
 Menampilkan progres bar penyelesaian beserta ringkasan total tugas, tugas aktif, tugas selesai, dan persentase.
 
-<img src="screenshots/statistik.png" alt="Halaman Statistik" width="280" />
+<img src="screenshots/statistik-tugas.png" alt="Halaman Statistik" width="280" />
 
 ---
 
@@ -88,4 +88,4 @@ flutter test
 
 ## Pernyataan Penggunaan AI
 
-AI dimanfaatkan sebagai asisten pendukung dalam merapikan tampilan Material Design 3, menyusun struktur dokumentasi README, serta memverifikasi hasil analisis dan pengujian otomatis. Proses menjalankan aplikasi, pengambilan tangkapan layar, dan validasi akhir dilakukan secara langsung oleh mahasiswa.
+AI digunakan sebagai asisten pendukung dalam menyusun struktur dokumentasi README, serta memverifikasi hasil analisis dan pengujian otomatis. Proses menjalankan aplikasi, pengambilan tangkapan layar, dan validasi akhir dilakukan secara langsung oleh saya.
