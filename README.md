@@ -79,6 +79,9 @@ flutter pub get
 # Menjalankan aplikasi di browser
 flutter run -d chrome
 
+# Menjalankan aplikasi di perangkat Android
+flutter run -d <Device-ID>
+
 # Analisis statis & unit/widget test
 flutter analyze
 flutter test
